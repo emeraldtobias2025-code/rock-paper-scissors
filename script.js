@@ -1,4 +1,4 @@
-console.log("My Javascript file is running!");
+console.log("Hello World!");
 
 let choices = ["rock", "paper", "scissors"];
 
@@ -47,6 +47,6 @@ if (humanScore === 5) {
 } else  if (computerScore === 5) {
  console.log("The computer is the ultimate winner!");
 } else {
- console.log("The game was continues!");
+ console.log("The game continues!");
 }
 }
